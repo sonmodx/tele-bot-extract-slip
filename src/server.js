@@ -207,10 +207,11 @@ async function extractPayment(image) {
 
   const text = response.choices[0]?.message?.content;
 
+  console.log("AI Model response:", OPENROUTER_MODEL, text);
+
   if (!text) {
     throw new Error("AI returned an empty result");
   }
-  console.log("Received AI response:", text);
 
   const result = JSON.parse(text);
   console.log("Extracted result:", result);
