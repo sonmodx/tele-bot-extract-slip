@@ -25,11 +25,11 @@ const required = {
 };
 
 // const chatBot8 = -1004340537942;
-const chatBot8 = -1004340537942;
-const chatHost8 = -1003727360841;
+const chatBot8 = -5150522744;
+const chatHost8 = -5508112203;
 // const chatBot9 = -1004327923730;
-const chatBot9 = -1004327923730;
-const chatHost9 = -1004392595938;
+const chatBot9 = -5461424690;
+const chatHost9 = -5569326944;
 
 for (const [key, value] of Object.entries(required)) {
   if (!value) throw new Error(`Missing environment variable: ${key}`);
