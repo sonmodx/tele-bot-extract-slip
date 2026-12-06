@@ -383,7 +383,7 @@ app.post("/telegram/webhook", async (req, res) => {
 
     const photo = photos[photos.length - 1];
     const image = await downloadTelegramPhoto(photo.file_id);
-    const payment = await extractPayment(image);
+    // const payment = await extractPayment(image);
     const transaction = await appendPayment(payment, chatId);
 
     // await sendMessage(
